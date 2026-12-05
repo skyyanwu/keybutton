@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2962FF</color>
+    <color name="primary_dark">#1E4FD8</color>
+    <color name="page_bg">#F2F4F8</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E3E6EF</color>
+    <color name="text_main">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="ok_green">#1B9E4B</color>
+    <color name="warn_red">#D93025</color>
+
+    <!-- 悬浮键盘 -->
+    <color name="panel_bg">#F21F2430</color>
+    <color name="panel_key_bg">#26FFFFFF</color>
+    <color name="panel_key_bg_pressed">#4DFFFFFF</color>
+    <color name="panel_text">#FFFFFF</color>
+    <color name="panel_text_dim">#B0B6C4</color>
+
+    <color name="ic_launcher_background">#2962FF</color>
+</resources>

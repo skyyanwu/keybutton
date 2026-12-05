@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_mouse_pad"
+    android:orientation="vertical">
+
+    <!-- 顶部把手：按住这里可把整块触摸板拖到任意位置 -->
+    <LinearLayout
+        android:id="@+id/pad_handle"
+        android:layout_width="match_parent"
+        android:layout_height="38dp"
+        android:clickable="true"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⋮⋮"
+            android:textColor="@color/panel_text_dim"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:text="@string/mouse_pad_title"
+            android:textColor="@color/panel_text"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/pad_close"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:gravity="center"
+            android:text="✕"
+            android:textColor="@color/panel_text"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <com.lite.keybutton.mouse.TouchpadView
+        android:id="@+id/pad_surface"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:layout_marginBottom="8dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

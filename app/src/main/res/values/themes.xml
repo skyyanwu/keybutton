@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/primary</item>
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:windowBackground">@color/page_bg</item>
+    </style>
+
+    <!-- 主按键 -->
+    <style name="K">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <!-- 功能键行（F1-F12） -->
+    <style name="K_Fn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">26dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text_dim</item>
+        <item name="android:textSize">9sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <!-- 宽键 -->
+    <style name="K_Back">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1.8</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="K_Tab">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1.5</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="K_Caps">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1.8</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="K_Enter">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1.8</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="K_Shift">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">2.2</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="K_Space">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">4</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:clickable">true</item>
+    </style>
+
+    <style name="K_Mod">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1.2</item>
+        <item name="android:layout_height">34dp</item>
+        <item name="android:layout_margin">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:background">@drawable/bg_panel_key</item>
+        <item name="android:textColor">@color/panel_text</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">键盘</string>
+    <string name="app_subtitle">极致轻量 · 物理按键模拟 · 仅两项权限</string>
+
+    <!-- 主界面 -->
+    <string name="card_overlay_title">① 悬浮窗权限</string>
+    <string name="card_shizuku_title">② Shizuku 授权</string>
+    <string name="card_service_title">③ 悬浮按钮</string>
+    <string name="card_usage_title">使用说明</string>
+
+    <string name="overlay_granted">✓ 已授予（可显示悬浮窗）</string>
+    <string name="overlay_missing">✗ 未授予（需开启悬浮窗权限）</string>
+    <string name="grant_overlay">去授权</string>
+    <string name="overlay_manual_hint">无法直接打开设置，请手动前往：系统设置 → 应用 → 蓝牙键盘 → 显示在其他应用上层</string>
+
+    <string name="shizuku_not_installed">✗ 未检测到 Shizuku：请先安装 Shizuku 应用并经 adb 激活</string>
+    <string name="shizuku_not_connected">✗ Shizuku 已安装但本应用未连接：请确认 Shizuku 正在运行，然后点「授权」；若已授权仍提示未连接，请强制停止本应用后重新打开</string>
+    <string name="shizuku_not_granted">✗ Shizuku 已连接，但尚未授权给本应用，请点「授权」</string>
+    <string name="shizuku_ready">✓ Shizuku 已连接并授权，可注入物理按键</string>
+    <string name="shizuku_how_btn">如何激活 Shizuku</string>
+    <string name="shizuku_recheck">重新检测连接状态</string>
+    <string name="shizuku_steps">1. 安装 Shizuku 应用（GitHub: RikkaApps/Shizuku 或酷安）\n2. 电脑连接 adb 后执行：\n   adb shell sh /sdcard/Android/data/moe.shizuku.privileged.api/start.sh\n   或使用「无线调试」配对方式激活（Shizuku 内自带引导）\n3. 回到本应用，点击下方「授权」</string>
+    <string name="grant_shizuku">授权</string>
+    <string name="shizuku_grant_failed">无法拉起授权页：Binder 尚未送达，请先强制停止本应用后重新打开，再点授权</string>
+
+    <string name="service_running">● 悬浮按钮运行中</string>
+    <string name="service_stopped">○ 悬浮按钮未运行</string>
+    <string name="start_service">启动悬浮按钮</string>
+    <string name="stop_service">停止悬浮按钮</string>
+    <string name="service_started">悬浮按钮已启动</string>
+
+    <string name="usage_steps">1. 开启悬浮窗权限（步骤①）\n2. 激活并授权 Shizuku（步骤②）\n3. 启动悬浮按钮（步骤③）\n4. 点击悬浮球 ⚡ 唤出按键键盘，点按即注入真实物理按键\n5. 长按悬浮球可拖动调整位置；键盘亦可整体拖动</string>
+    <string name="key_list_hint">支持按键：电源 / 音量+ / 音量- / 返回 / 主页 / 多任务</string>
+
+    <!-- 悬浮键盘 -->
+    <string name="panel_title">物理按键</string>
+    <string name="panel_footer">点击注入真实物理按键</string>
+    <string name="key_power">电源</string>
+    <string name="key_vol_up">音量+</string>
+    <string name="key_vol_down">音量-</string>
+    <string name="key_back">返回</string>
+    <string name="key_home">主页</string>
+    <string name="key_recents">多任务</string>
+
+    <!-- 通知 -->
+    <string name="notify_title">悬浮按键运行中</string>
+    <string name="notify_text">点击悬浮球 ⚡ 唤出物理按键键盘</string>
+
+    <!-- 鼠标悬浮窗 -->
+    <string name="mouse_pad_title">鼠标触摸板 · 按住这里拖动</string>
+    <string name="mouse_notify_title">鼠标悬浮球运行中</string>
+    <string name="mouse_notify_text">点悬浮球唤出鼠标触摸板</string>
+    <string name="mouse_service_running">● 鼠标悬浮球运行中</string>
+    <string name="mouse_service_stopped">○ 鼠标悬浮球未运行</string>
+    <string name="mouse_start">启动鼠标悬浮球</string>
+    <string name="mouse_stop">停止鼠标悬浮球</string>
+    <string name="mouse_started">鼠标悬浮球已启动</string>
+    <string name="mouse_stopped">鼠标悬浮球已停止</string>
+    <string name="mouse_tip">鼠标是独立悬浮窗，与键盘互不影响：单击鼠标悬浮球唤出触摸板，点右上角 ✕ 收起。触摸板内拖动移动光标、单击左键、双击或双指轻点右键、长按拖动按住左键、双指上下滑滚轮。</string>
+
+    <!-- 蓝牙模式 -->
+    <string name="bt_card_title">蓝牙模式（本机当键盘鼠标用）</string>
+    <string name="bt_status_off">○ 蓝牙模式未开启</string>
+    <string name="bt_status_broadcasting">● 正在广播，等待电脑连接…</string>
+    <string name="bt_start">开启蓝牙模式</string>
+    <string name="bt_stop">关闭蓝牙模式</string>
+    <string name="bt_tip">开启后，本机变成一块标准蓝牙键盘 + 鼠标，直接给另一台设备（电脑 / 平板 / 电视）打字和移动光标，对端不用装任何软件。\n用法：① 开启后，在电脑「蓝牙 → 添加设备」里找到「键盘 蓝牙键鼠」并连接；② 回到本机点悬浮球，照常用键盘和触摸板——按键会发到电脑。\n注意：蓝牙模式开启期间，键盘与鼠标的输入只发往对端，不再作用于本机；关闭后恢复本机注入。</string>
+    <string name="bt_need_bluetooth">请先打开手机的蓝牙开关</string>
+    <string name="bt_perm_denied">缺少蓝牙权限：请在系统设置里允许本应用使用蓝牙</string>
+    <string name="bt_unsupported">本机不支持 BLE 外设广播，无法作为蓝牙键鼠（部分机型需在开发者选项里开启「蓝牙 HCI 日志」类开关或使用支持 BLE 外设的设备）</string>
+    <string name="bt_started">蓝牙模式已开启，请在电脑蓝牙列表里选择「%1$s」</string>
+
+    <!-- 提示 -->
+    <string name="hint_shizuku_not_ready">Shizuku 未就绪：请先激活并授权（见应用内引导）</string>
+    <string name="hint_overlay_first">请先开启悬浮窗权限</string>
+    <string name="hint_shizuku_first">请先安装并激活 Shizuku</string>
+    <string name="hint_shizuku_grant">请先授予 Shizuku 权限</string>
+    <string name="shizuku_granted">Shizuku 授权成功</string>
+    <string name="shizuku_denied">授权被拒绝</string>
+</resources>

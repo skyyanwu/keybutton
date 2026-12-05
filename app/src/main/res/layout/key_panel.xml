@@ -1,0 +1,129 @@
+<?xml version="1.0"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/key_panel_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_panel"
+    android:padding="6dp">
+
+    <!-- 标题栏 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <TextView
+            android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="键盘" android:textColor="@color/panel_text"
+            android:textSize="12sp" android:textStyle="bold"
+            android:paddingStart="4dp" android:paddingEnd="8dp" />
+        <TextView
+            android:id="@+id/key_panel_close"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="✕" android:textColor="@color/panel_text_dim"
+            android:textSize="14sp" android:padding="6dp" />
+    </LinearLayout>
+
+    <!-- 功能键行 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView style="@style/K_Fn" android:tag="h:41" android:text="Esc" />
+        <TextView style="@style/K_Fn" android:tag="h:58" android:text="F1" />
+        <TextView style="@style/K_Fn" android:tag="h:59" android:text="F2" />
+        <TextView style="@style/K_Fn" android:tag="h:60" android:text="F3" />
+        <TextView style="@style/K_Fn" android:tag="h:61" android:text="F4" />
+        <TextView style="@style/K_Fn" android:tag="h:62" android:text="F5" />
+        <TextView style="@style/K_Fn" android:tag="h:63" android:text="F6" />
+        <TextView style="@style/K_Fn" android:tag="h:64" android:text="F7" />
+        <TextView style="@style/K_Fn" android:tag="h:65" android:text="F8" />
+        <TextView style="@style/K_Fn" android:tag="h:66" android:text="F9" />
+        <TextView style="@style/K_Fn" android:tag="h:67" android:text="F10" />
+        <TextView style="@style/K_Fn" android:tag="h:68" android:text="F11" />
+        <TextView style="@style/K_Fn" android:tag="h:69" android:text="F12" />
+        <TextView style="@style/K_Fn" android:tag="h:76" android:text="Del" />
+    </LinearLayout>
+
+    <!-- 数字行 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView style="@style/K" android:tag="h:53" android:text="`" />
+        <TextView style="@style/K" android:tag="h:30" android:text="1" />
+        <TextView style="@style/K" android:tag="h:31" android:text="2" />
+        <TextView style="@style/K" android:tag="h:32" android:text="3" />
+        <TextView style="@style/K" android:tag="h:33" android:text="4" />
+        <TextView style="@style/K" android:tag="h:34" android:text="5" />
+        <TextView style="@style/K" android:tag="h:35" android:text="6" />
+        <TextView style="@style/K" android:tag="h:36" android:text="7" />
+        <TextView style="@style/K" android:tag="h:37" android:text="8" />
+        <TextView style="@style/K" android:tag="h:38" android:text="9" />
+        <TextView style="@style/K" android:tag="h:39" android:text="0" />
+        <TextView style="@style/K" android:tag="h:45" android:text="-" />
+        <TextView style="@style/K" android:tag="h:46" android:text="=" />
+        <TextView style="@style/K_Back" android:tag="h:42" android:text="⌫" />
+    </LinearLayout>
+
+    <!-- QWERTY -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView style="@style/K_Tab" android:tag="h:43" android:text="Tab" />
+        <TextView style="@style/K" android:tag="h:20" android:text="Q" />
+        <TextView style="@style/K" android:tag="h:26" android:text="W" />
+        <TextView style="@style/K" android:tag="h:8" android:text="E" />
+        <TextView style="@style/K" android:tag="h:21" android:text="R" />
+        <TextView style="@style/K" android:tag="h:23" android:text="T" />
+        <TextView style="@style/K" android:tag="h:28" android:text="Y" />
+        <TextView style="@style/K" android:tag="h:24" android:text="U" />
+        <TextView style="@style/K" android:tag="h:12" android:text="I" />
+        <TextView style="@style/K" android:tag="h:18" android:text="O" />
+        <TextView style="@style/K" android:tag="h:19" android:text="P" />
+        <TextView style="@style/K" android:tag="h:47" android:text="[" />
+        <TextView style="@style/K" android:tag="h:48" android:text="]" />
+        <TextView style="@style/K" android:tag="h:49" android:text="\" />
+    </LinearLayout>
+
+    <!-- ASDF -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/key_caps" style="@style/K_Caps" android:tag="h:57" android:text="Caps" />
+        <TextView style="@style/K" android:tag="h:4" android:text="A" />
+        <TextView style="@style/K" android:tag="h:22" android:text="S" />
+        <TextView style="@style/K" android:tag="h:7" android:text="D" />
+        <TextView style="@style/K" android:tag="h:9" android:text="F" />
+        <TextView style="@style/K" android:tag="h:10" android:text="G" />
+        <TextView style="@style/K" android:tag="h:11" android:text="H" />
+        <TextView style="@style/K" android:tag="h:13" android:text="J" />
+        <TextView style="@style/K" android:tag="h:14" android:text="K" />
+        <TextView style="@style/K" android:tag="h:15" android:text="L" />
+        <TextView style="@style/K" android:tag="h:51" android:text=";" />
+        <TextView style="@style/K" android:tag="h:52" android:text="'" />
+        <TextView style="@style/K_Enter" android:tag="h:40" android:text="Enter" />
+    </LinearLayout>
+
+    <!-- Shift 行 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/key_shift" style="@style/K_Shift" android:text="⇧ Shift" />
+        <TextView style="@style/K" android:tag="h:29" android:text="Z" />
+        <TextView style="@style/K" android:tag="h:27" android:text="X" />
+        <TextView style="@style/K" android:tag="h:6" android:text="C" />
+        <TextView style="@style/K" android:tag="h:25" android:text="V" />
+        <TextView style="@style/K" android:tag="h:5" android:text="B" />
+        <TextView style="@style/K" android:tag="h:17" android:text="N" />
+        <TextView style="@style/K" android:tag="h:16" android:text="M" />
+        <TextView style="@style/K" android:tag="h:54" android:text="," />
+        <TextView style="@style/K" android:tag="h:55" android:text="." />
+        <TextView style="@style/K" android:tag="h:56" android:text="/" />
+        <TextView android:id="@+id/key_shift_r" style="@style/K_Shift" android:text="⇧" />
+    </LinearLayout>
+
+    <!-- 底行 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/key_ctrl" style="@style/K_Mod" android:text="Ctrl" />
+        <TextView android:id="@+id/key_alt" style="@style/K_Mod" android:text="Alt" />
+        <TextView style="@style/K_Mod" android:tag="h:227" android:text="Win" />
+        <TextView style="@style/K_Space" android:tag="h:44" android:text="空格" />
+        <TextView style="@style/K_Mod" android:text="Alt" />
+        <TextView android:id="@+id/key_ctrl_r" style="@style/K_Mod" android:text="Ctrl" />
+        <TextView style="@style/K_Mod" android:tag="h:80" android:text="←" />
+        <TextView style="@style/K_Mod" android:tag="h:82" android:text="↑" />
+        <TextView style="@style/K_Mod" android:tag="h:81" android:text="↓" />
+        <TextView style="@style/K_Mod" android:tag="h:79" android:text="→" />
+    </LinearLayout>
+</LinearLayout>
