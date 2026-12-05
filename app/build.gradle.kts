@@ -1,3 +1,7 @@
+/*
+ * 作者：sky言午
+ */
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
