@@ -4,6 +4,14 @@
 通过 **Shizuku + /dev/uhid** 创建真实 USB HID 键盘设备，悬浮球唤起全键位键盘，
 每个键一对一模拟物理按键，支持长按保持、多键同按、自定义键位与自定义背景。
 
+## 下载
+
+最新安装包见 [Releases](https://github.com/skyyanwu/keybutton/releases/latest)：
+
+- 当前版本 `v1.9.0`（含蓝牙键鼠模式）
+- 直链：`https://github.com/skyyanwu/keybutton/releases/download/v1.9.0/keybutton-v1.9.0.apk`
+- 要求 Android 8.0 (API 26) 及以上，arm64-v8a
+
 ## 功能特性
 
 - **真实 HID 键盘**：经 Shizuku 以 shell 身份常驻运行 native 守护进程，在内核创建真实
