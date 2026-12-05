@@ -1,3 +1,7 @@
+/*
+ * 作者：sky言午
+ */
+
 pluginManagement {
     repositories {
         google()

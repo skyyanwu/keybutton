@@ -1,3 +1,7 @@
+/*
+ * 作者：sky言午
+ */
+
 #include <linux/uhid.h>
 #include <linux/input.h>
 #include <fcntl.h>
